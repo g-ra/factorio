@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gra.bookdigest.core.summary.ExtractiveChunkSummarizerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-25T05:36:46.240Z" hostname="vm" time="0.033">
+  <properties/>
+  <testcase name="Укладывается в заданный объём" classname="com.gra.bookdigest.core.summary.ExtractiveChunkSummarizerTest" time="0.017"/>
+  <testcase name="Не падает на пустом и очень коротком тексте" classname="com.gra.bookdigest.core.summary.ExtractiveChunkSummarizerTest" time="0.005"/>
+  <testcase name="Возвращает предложения оригинала в исходном порядке" classname="com.gra.bookdigest.core.summary.ExtractiveChunkSummarizerTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

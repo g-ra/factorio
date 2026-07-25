@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gra.bookdigest.core.summary.BookSummarizerTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-07-25T05:36:45.855Z" hostname="vm" time="0.382">
+  <properties/>
+  <testcase name="Безнадёжный фрагмент помечается ошибкой, остальные пересказываются" classname="com.gra.bookdigest.core.summary.BookSummarizerTest" time="0.281"/>
+  <testcase name="Без готовой модели обзор строится экстрактивно, а не падает" classname="com.gra.bookdigest.core.summary.BookSummarizerTest" time="0.029"/>
+  <testcase name="Пересказывает все фрагменты и сохраняет каждый сразу" classname="com.gra.bookdigest.core.summary.BookSummarizerTest" time="0.014"/>
+  <testcase name="Промпт получает язык и целевой объём фрагмента" classname="com.gra.bookdigest.core.summary.BookSummarizerTest" time="0.006"/>
+  <testcase name="Обзор книги сводит саммари иерархически" classname="com.gra.bookdigest.core.summary.BookSummarizerTest" time="0.021"/>
+  <testcase name="Повторяет неудачный фрагмент и идёт дальше, а не падает целиком" classname="com.gra.bookdigest.core.summary.BookSummarizerTest" time="0.01"/>
+  <testcase name="События прогресса идут по порядку и заканчиваются Finished" classname="com.gra.bookdigest.core.summary.BookSummarizerTest" time="0.004"/>
+  <testcase name="Продолжает с места остановки, не переделывая готовое" classname="com.gra.bookdigest.core.summary.BookSummarizerTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

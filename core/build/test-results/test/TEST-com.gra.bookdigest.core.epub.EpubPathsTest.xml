@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gra.bookdigest.core.epub.EpubPathsTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-07-25T05:36:45.851Z" hostname="vm" time="0.002">
+  <properties/>
+  <testcase name="Разрешает относительные ссылки" classname="com.gra.bookdigest.core.epub.EpubPathsTest" time="0.001"/>
+  <testcase name="Срезает якорь и ведущий слеш" classname="com.gra.bookdigest.core.epub.EpubPathsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

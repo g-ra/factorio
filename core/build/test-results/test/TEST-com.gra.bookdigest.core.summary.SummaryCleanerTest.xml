@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gra.bookdigest.core.summary.SummaryCleanerTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-07-25T05:36:46.279Z" hostname="vm" time="0.025">
+  <properties/>
+  <testcase name="Обрезает оборванное на полуслове последнее предложение" classname="com.gra.bookdigest.core.summary.SummaryCleanerTest" time="0.002"/>
+  <testcase name="Не выбрасывает текст, если целых предложений почти нет" classname="com.gra.bookdigest.core.summary.SummaryCleanerTest" time="0.001"/>
+  <testcase name="Разворачивает ответ, обёрнутый в блок кода" classname="com.gra.bookdigest.core.summary.SummaryCleanerTest" time="0.002"/>
+  <testcase name="Срезает английское вступление" classname="com.gra.bookdigest.core.summary.SummaryCleanerTest" time="0.002"/>
+  <testcase name="Схлопывает лишние пустые строки" classname="com.gra.bookdigest.core.summary.SummaryCleanerTest" time="0.002"/>
+  <testcase name="Не трогает нормальный текст" classname="com.gra.bookdigest.core.summary.SummaryCleanerTest" time="0.004"/>
+  <testcase name="Убирает служебный хвост после текста" classname="com.gra.bookdigest.core.summary.SummaryCleanerTest" time="0.004"/>
+  <testcase name="Срезает вступление модели" classname="com.gra.bookdigest.core.summary.SummaryCleanerTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

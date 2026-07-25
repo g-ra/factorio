@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gra.bookdigest.core.epub.EpubParserTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-07-25T05:36:45.428Z" hostname="vm" time="0.416">
+  <properties/>
+  <testcase name="Читает метаданные и главы из EPUB 3" classname="com.gra.bookdigest.core.epub.EpubParserTest" time="0.29"/>
+  <testcase name="Первым блоком главы идёт заголовок, дальше абзацы" classname="com.gra.bookdigest.core.epub.EpubParserTest" time="0.011"/>
+  <testcase name="HTML-сущности раскрываются, разметка не попадает в текст" classname="com.gra.bookdigest.core.epub.EpubParserTest" time="0.011"/>
+  <testcase name="Внятно сообщает, что файл не EPUB" classname="com.gra.bookdigest.core.epub.EpubParserTest" time="0.003"/>
+  <testcase name="Вложенные блоки не дублируют текст" classname="com.gra.bookdigest.core.epub.EpubParserTest" time="0.002"/>
+  <testcase name="Порядок глав берётся из spine, а не из имён файлов" classname="com.gra.bookdigest.core.epub.EpubParserTest" time="0.008"/>
+  <testcase name="Читает настоящий zip и разрешает относительные пути" classname="com.gra.bookdigest.core.epub.EpubParserTest" time="0.047"/>
+  <testcase name="Берёт заголовки глав из NCX в EPUB 2" classname="com.gra.bookdigest.core.epub.EpubParserTest" time="0.02"/>
+  <testcase name="Находит OPF, даже если container.xml отсутствует" classname="com.gra.bookdigest.core.epub.EpubParserTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
