@@ -94,9 +94,7 @@ dependencies {
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
-    implementation(libs.androidx.lifecycle.service)
     implementation(libs.androidx.navigation.compose)
-    implementation(libs.androidx.documentfile)
     implementation(libs.androidx.datastore.preferences)
 
     implementation(libs.androidx.room.runtime)
