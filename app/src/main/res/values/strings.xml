@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Конспект</string>
+
+    <string name="notification_channel">Пересказ книг</string>
+    <string name="notification_title">Готовлю пересказ</string>
+    <string name="notification_preparing">Разбираю книгу…</string>
+    <string name="notification_progress">Фрагмент %1$d из %2$d</string>
+    <string name="action_stop">Остановить</string>
+</resources>

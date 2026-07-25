@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Книги и модель занимают гигабайты и восстанавливаются импортом заново. -->
+    <exclude domain="file" path="books/" />
+    <exclude domain="file" path="models/" />
+</full-backup-content>

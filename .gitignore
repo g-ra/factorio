@@ -1,0 +1,15 @@
+# Gradle / Android Studio
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+
+# Исходники llama.cpp подтягиваются скриптом, в репозитории им делать нечего
+app/src/main/cpp/third_party/
+
+# Модели и книги — большие файлы, не для git
+*.gguf
+*.epub
